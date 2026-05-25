@@ -123,6 +123,8 @@ dependencies {
 
     // Semantic versioning parser
     implementation(libs.semver.parser)
+
+    testImplementation(libs.junit)
 }
 
 android {

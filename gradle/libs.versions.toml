@@ -26,6 +26,7 @@ kotlin-process = "1.5.1"
 ktor = "3.4.3"
 ktx = "1.18.0"
 libsu = "6.0.0"
+junit = "4.13.2"
 markdown-renderer = "0.40.2"
 # Remove when released stable 1.5.0 in Compose BOM. Fix for https://github.com/MorpheApp/morphe-manager/issues/74
 material3 = "1.5.0-alpha19" # 1.5.0-alpha09 API Changes: Remove deprecated experimental ModalBottomSheet
@@ -58,6 +59,7 @@ activity-compose = { group = "androidx.activity", name = "activity-compose", ver
 work-runtime-ktx = { group = "androidx.work", name = "work-runtime-ktx", version.ref = "work-runtime" }
 preferences-datastore = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "preferences-datastore" }
 appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
 
 # Compose
 compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "compose-bom" }
